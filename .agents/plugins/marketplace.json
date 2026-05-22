@@ -1,0 +1,20 @@
+{
+  "name": "codex-git-push-summary",
+  "interface": {
+    "displayName": "Git Push Summary"
+  },
+  "plugins": [
+    {
+      "name": "git-push-summary",
+      "source": {
+        "source": "local",
+        "path": "./plugins/git-push-summary"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

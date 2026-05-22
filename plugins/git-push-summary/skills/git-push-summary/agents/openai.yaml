@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Push Summary"
+  short_description: "Summarize current Git changes before pushing."
+  default_prompt: "Use $git-push-summary to summarize the current project diff before pushing."

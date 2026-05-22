@@ -1,0 +1,34 @@
+﻿{
+  "name": "@sgdr/codex-git-push-summary",
+  "version": "0.1.0",
+  "description": "Codex plugin and npx installer for Git push summaries.",
+  "license": "MIT",
+  "author": "sgdr",
+  "homepage": "https://github.com/sgdr/codex-git-push-summary#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sgdr/codex-git-push-summary.git"
+  },
+  "keywords": [
+    "codex",
+    "codex-plugin",
+    "codex-skill",
+    "git",
+    "diff",
+    "summary"
+  ],
+  "bin": {
+    "codex-git-push-summary": "./bin/install.js"
+  },
+  "files": [
+    ".agents/",
+    "plugins/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
+

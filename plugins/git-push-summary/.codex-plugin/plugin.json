@@ -1,0 +1,38 @@
+﻿{
+  "name": "git-push-summary",
+  "version": "0.1.0",
+  "description": "Generate concise push-ready summaries from the current Git working tree.",
+  "author": {
+    "name": "sgdr",
+    "url": "https://github.com/sgdr"
+  },
+  "homepage": "https://github.com/sgdr/codex-git-push-summary",
+  "repository": "https://github.com/sgdr/codex-git-push-summary",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skill",
+    "git",
+    "diff",
+    "summary"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Git Push Summary",
+    "shortDescription": "Summarize local Git changes before pushing.",
+    "longDescription": "Adds a Codex skill that inspects the current Git working tree and produces a short Chinese summary of staged, unstaged, and untracked changes, including notes and a suggested conventional commit message.",
+    "developerName": "sgdr",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Git"
+    ],
+    "websiteURL": "https://github.com/sgdr/codex-git-push-summary",
+    "defaultPrompt": [
+      "Use $git-push-summary to summarize this diff.",
+      "/git-push"
+    ],
+    "brandColor": "#2563EB"
+  }
+}
+
